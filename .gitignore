@@ -1,0 +1,43 @@
+# Python cache and compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environment folders
+venv/
+env/
+.venv/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Model and large files (you can comment these out if you want them tracked)
+#models/*.h5
+#models/*.pkl
+#models/*.json
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Streamlit cache
+.streamlit/
+
+# IDE / Editor settings
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Dataset backups (optional)
+data/raw/*
+data/cleaned/*
+
+# Outputs and reports
+outputs/
+reports/
