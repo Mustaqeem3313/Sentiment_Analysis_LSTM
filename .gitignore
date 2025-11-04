@@ -41,3 +41,6 @@ data/cleaned/*
 # Outputs and reports
 outputs/
 reports/
+
+# Ignore large cleaned dataset
+data/IMDB_cleaned.csv
